@@ -1,6 +1,6 @@
 # AOGTrollPlugin
 
-[![License](https://shields.io)](LICENSE)
+![License](https://img.shields.io/github/license/Artemon0/AOGTrollPlugin)
 
 Administrative effects plugin for Counter-Strike 2 and CounterStrikeSharp. [Русский](README_RU.md) · [Documentation](https://artemon0.github.io/AOGTrollPlugin/)
 
